@@ -1883,7 +1883,13 @@
                 "comentario_original": "Copa do Brasil - 2026 - Masculino - Semifinal - Único x Único - 2ª Rodada - Vasco x Palmeiras"
             }
         ],
-        "FINAL": []
+        "FINAL": [
+            {
+                "nome": "Grêmio x Palmeiras",
+                "key": "MC44MTg4MDg3OTk0NDA3OTQ0",
+                "comentario_original": "Copa do Brasil - 2026 - Masculino - Final - Único x Único - 1ª Rodada - Grêmio x Palmeiras"
+            }
+        ]
     },
     "Copa do Mundo": {
         "Rodada 1": [
