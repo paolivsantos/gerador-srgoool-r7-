@@ -1446,7 +1446,58 @@
                 "comentario_original": "Campeonato Brasileiro - 2026 - Série A - Única - Único x Único - 37ª Rodada - Atlético Mineiro x Vasco"
             }
         ],
-        "Rodada 38": []
+        "Rodada 38": [
+            {
+                "nome": "Vasco x Vitória",
+                "key": "MC43NTY3Mzg3Nzc5NzcxNzEy",
+                "comentario_original": "Campeonato Brasileiro - 2026 - Série A - Única - Único x Único - 38ª Rodada - Vasco x Vitória"
+            },
+            {
+                "nome": "Santos x Botafogo",
+                "key": "MC41MDQxMDMwNjk2NjMxNDM4",
+                "comentario_original": "Campeonato Brasileiro - 2026 - Série A - Única - Único x Único - 38ª Rodada - Santos x Botafogo"
+            },
+            {
+                "nome": "Remo x Corinthians",
+                "key": "MC4zMTM0Njg4NjkxMzYxNTE3NA==",
+                "comentario_original": "Campeonato Brasileiro - 2026 - Série A - Única - Único x Único - 38ª Rodada - Remo x Corinthians"
+            },
+            {
+                "nome": "Palmeiras x Coritiba",
+                "key": "MC4zODM1MzM5Njg5NDczOTM4",
+                "comentario_original": "Campeonato Brasileiro - 2026 - Série A - Única - Único x Único - 38ª Rodada - Palmeiras x Coritiba"
+            },
+            {
+                "nome": "Grêmio x Mirassol",
+                "key": "MC4yMTkyOTc0MjQxNjMwMTUwNA==",
+                "comentario_original": "Campeonato Brasileiro - 2026 - Série A - Única - Único x Único - 38ª Rodada - Grêmio x Mirassol"
+            },
+            {
+                "nome": "Flamengo x Chapecoense",
+                "key": "MC40MjAzNDYzNzQwODM2MzI5Ng==",
+                "comentario_original": "Campeonato Brasileiro - 2026 - Série A - Única - Único x Único - 38ª Rodada - Flamengo x Chapecoense"
+            },
+            {
+                "nome": "Cruzeiro x Internacional",
+                "key": "MC42NDA4MDkzMjg4OTIwOTA2",
+                "comentario_original": "Campeonato Brasileiro - 2026 - Série A - Única - Único x Único - 38ª Rodada - Cruzeiro x Internacional"
+            },
+            {
+                "nome": "Bragantino x Fluminense",
+                "key": "MC41MjgzMzY3OTQ2MDc2NTQ5",
+                "comentario_original": "Campeonato Brasileiro - 2026 - Série A - Única - Único x Único - 38ª Rodada - Bragantino x Fluminense"
+            },
+            {
+                "nome": "Bahia x Atlético Mineiro",
+                "key": "MC40ODg2MjExMTYxMzk1NzMxNQ==",
+                "comentario_original": "Campeonato Brasileiro - 2026 - Série A - Única - Único x Único - 38ª Rodada - Bahia x Atlético Mineiro"
+            },
+            {
+                "nome": "Athletico Paranaense x São Paulo",
+                "key": "MC41MjgzODQ5NjU0MDUyMjY2",
+                "comentario_original": "Campeonato Brasileiro - 2026 - Série A - Única - Único x Único - 38ª Rodada - Athletico Paranaense x São Paulo"
+            }
+        ]
     },
     "Champions League 2025/2026": {
         "Playoffs - Jogos de Ida": [
