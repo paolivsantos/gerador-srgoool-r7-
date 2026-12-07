@@ -1992,7 +1992,9 @@
             }
         ]
     },
-    "Copa Intercontinental": {},
+    "Copa Intercontinental": {
+        "Clássico das Américas": []
+    },
     "Copa Sulamericana": {
         "Rodada 1": [
             {
