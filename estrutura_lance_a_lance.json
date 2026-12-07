@@ -1993,7 +1993,13 @@
         ]
     },
     "Copa Intercontinental": {
-        "Clássico das Américas": []
+        "Clássico das Américas": [
+            {
+                "nome": "Palmeiras x Toluca",
+                "key": "MC40MDY4MzgxMTc1NDYyNTExNQ==",
+                "comentario_original": "Copa Intercontinental da FIFA - 2026 - Única - Clássico das Américas - Único x Único - 1ª Rodada - Palmeiras x Toluca"
+            }
+        ]
     },
     "Copa Sulamericana": {
         "Rodada 1": [
