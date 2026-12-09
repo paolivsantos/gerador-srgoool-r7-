@@ -2000,7 +2000,13 @@
                 "comentario_original": "Copa Intercontinental da FIFA - 2026 - Única - Clássico das Américas - Único x Único - 1ª Rodada - Palmeiras x Toluca"
             }
         ],
-        "Fase 1": []
+        "Fase 1": [
+            {
+                "nome": "Palmeiras x Mamelodi Sundowns",
+                "key": "MC43MzEyNzUyNTU1NDE1NzM1",
+                "comentario_original": "Copa Intercontinental da FIFA - 2026 - Única - Copa Challenger - Único x Único - 1ª Rodada - Palmeiras x Mamelodi Sundowns"
+            }
+        ]
     },
     "Copa Sulamericana": {
         "Rodada 1": [
