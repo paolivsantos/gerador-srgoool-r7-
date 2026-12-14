@@ -2007,7 +2007,13 @@
                 "comentario_original": "Copa Intercontinental da FIFA - 2026 - Única - Copa Challenger - Único x Único - 1ª Rodada - Palmeiras x Mamelodi Sundowns"
             }
         ],
-        "FINAL": []
+        "FINAL": [
+            {
+                "nome": "PSG x Mamelodi Sundowns",
+                "key": "MC42ODEzMDA0MTM0OTgwMDM0",
+                "comentario_original": "Copa Intercontinental da FIFA - 2026 - Única - Copa Intercontinental - Final - Único x Único - 1ª Rodada - PSG x Mamelodi Sundowns"
+            }
+        ]
     },
     "Copa Sulamericana": {
         "Rodada 1": [
